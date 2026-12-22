@@ -1,0 +1,10 @@
+name: ara3801
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Landmark Route — planner of screen reading adaptations with steps, estimated costs and priorities (ARA 3801, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3801:
+    main: src/main.cr
