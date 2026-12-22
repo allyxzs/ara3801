@@ -1,0 +1,33 @@
+{
+ "n": 3801,
+ "name": "Landmark Route",
+ "function": "planner of screen reading adaptations with steps, estimated costs and priorities",
+ "palette": "#38bdf8",
+ "layout": "pilltop",
+ "port": 38010,
+ "defaults": [
+  20.0,
+  4.0,
+  50.0,
+  5.0
+ ],
+ "result": [
+  1000.0,
+  5.0,
+  25.0,
+  28.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"10\" stroke-dasharray=\"28 10\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#38bdf8\"/></svg>"
+}
